@@ -323,8 +323,8 @@ To provide you with the most accurate advice tailored to your nationality, work 
               <span class="text-muted" style="font-size: 10px;">
                 <i class="fa-solid fa-shield-halved text-primary me-1"></i> Certified Legal Guidance &bull; Doha
               </span>
-              <a href="https://elavatex.com" target="_blank" rel="noopener noreferrer" class="chat-elavatex-link" title="Developed by ElavateX - High Performance Digital &amp; AI Systems">
-                <span class="elavatex-chat-dot"></span> Developed by <strong class="elavatex-highlight">ElavateX</strong> <i class="fa-solid fa-arrow-up-right-from-square" style="font-size: 8px;"></i>
+              <a href="https://elavatex.com/" target="_blank" rel="noopener" class="chat-elavatex-link" title="Developed by ElavateX.com - High Performance Digital &amp; AI Systems">
+                <span class="elavatex-chat-dot"></span> Developed by <strong class="elavatex-highlight">ElavateX.com</strong> <i class="fa-solid fa-arrow-up-right-from-square" style="font-size: 8px;"></i>
               </a>
             </div>
           </div>
